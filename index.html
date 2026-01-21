@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SEHAT GO</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: linear-gradient(180deg, #050b1d, #0b1c32);
+    color: white;
+}
+
+/* HEADER */
+header {
+    height: 70px;
+    background: #020a18;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #4fd1ff;
+}
+
+.menu {
+    font-size: 26px;
+    cursor: pointer;
+}
+
+/* MAIN */
+.main {
+    padding: 40px 80px;
+}
+
+.heading {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.sub {
+    color: #9fb3d1;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+/* CARD */
+.card {
+    height: 110px;
+    border-radius: 16px;
+    padding: 18px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 10px 22px rgba(0,0,0,0.35);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+/* LEFT TEXT */
+.info {
+    display: flex;
+    flex-direction: column;
+}
+
+.label {
+    font-size: 15px;
+    font-weight: 600;
+    color: #e4ecff;
+}
+
+.value {
+    font-size: 26px;
+    font-weight: 700;
+    margin-top: 4px;
+}
+
+/* ICON */
+.icon {
+    font-size: 38px;
+    opacity: 0.9;
+}
+
+/* COLORS */
+.temp { background: linear-gradient(135deg, #ff6a6a, #ff8f8f); }
+.heart { background: linear-gradient(135deg, #ff3d6f, #ff7a9c); }
+.bpm { background: linear-gradient(135deg, #6c63ff, #8a84ff); }
+.oxygen { background: linear-gradient(135deg, #00d4ff, #3be8ff); }
+
+/* FOOTER */
+.footer {
+    margin-top: 40px;
+    text-align: center;
+    font-size: 13px;
+    color: #7f94b8;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">SEHAT GO</div>
+    <div class="menu">☰</div>
+</header>
+
+<div class="main">
+    <div class="heading">Health Dashboard</div>
+    <div class="sub">Real-time health monitoring overview</div>
+
+    <div class="grid">
+        <div class="card temp">
+            <div class="info">
+                <div class="label">Temperature</div>
+                <div class="value">-- °C</div>
+            </div>
+            <div class="icon">🌡️</div>
+        </div>
+
+        <div class="card heart">
+            <div class="info">
+                <div class="label">Heart Rate</div>
+                <div class="value">-- bpm</div>
+            </div>
+            <div class="icon">❤️</div>
+        </div>
+
+        <div class="card bpm">
+            <div class="info">
+                <div class="label">Pulse (BPM)</div>
+                <div class="value">--</div>
+            </div>
+            <div class="icon">📈</div>
+        </div>
+
+        <div class="card oxygen">
+            <div class="info">
+                <div class="label">Oxygen Level</div>
+                <div class="value">-- %</div>
+            </div>
+            <div class="icon">🫁</div>
+        </div>
+    </div>
+
+    <div class="footer">
+        © 2026 SEHAT GO — Smart Health Monitoring System
+    </div>
+</div>
+
+</body>
+</html>
